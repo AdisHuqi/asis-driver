@@ -1,4 +1,4 @@
-![ASIS Driver in Albania](media/route.gif)
+![An ASIS Driver taxi moving along an illustrated road](media/route.gif)
 
 # ASIS Driver
 
@@ -6,7 +6,7 @@ The mobile app for approved ASIS TAXI drivers in Albania. Go online when you are
 
 ## Get the app
 
-[Download for iPhone](https://apps.apple.com/al/app/asis-driver/id6834780113) · [Install on Android](https://play.google.com/store/apps/details?id=com.asistaxi.driver)
+[Download for iPhone](https://apps.apple.com/al/app/asis-driver/id6834780113) Â· [Install on Android](https://play.google.com/store/apps/details?id=com.asistaxi.driver)
 
 Sign in with your approved driver account after installing.
 
@@ -16,4 +16,4 @@ Sign in with your approved driver account after installing.
 - **Meet your passenger.** Open navigation and use trip chat to agree on a meeting point.
 - **Review your work.** Update trip progress, then check your completed rides and earnings.
 
-[Visit ASIS TAXI](https://asistaxi.com) · Booking a ride? [Get ASIS TAXI](https://github.com/AdisHuqi/asis-taxi).
+[Visit ASIS TAXI](https://asistaxi.com) Â· Booking a ride? [Get ASIS TAXI](https://github.com/AdisHuqi/asis-taxi).
